@@ -6,7 +6,7 @@ function ClickCounter() {
   const [count, setCount] = useState(0); 
  
   const ClickHandle = () => { 
-    setCount((prevCount) => prevCount + 1); 
+    setCount((prevCount) => prevCount + 1);
   }; 
  
   return ( 

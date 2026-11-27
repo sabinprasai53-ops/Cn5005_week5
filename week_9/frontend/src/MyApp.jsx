@@ -3,6 +3,7 @@ import { Routes, Route, Link } from "react-router-dom";
 import AddEmployee from "./AddEmp";
 import EmployeeList from "./EmpList";
 import UpdateEmployees from "./EmpUpdate";
+import EmpCount from "./EmpCount";
 
 function MyApp() {
   return (
@@ -22,6 +23,10 @@ function MyApp() {
           <li>
             <Link to="/update">UpdateEmployees</Link>
           </li>
+
+          <li>
+            <Link to="/count">EmployeeCount</Link>
+          </li>
         </ul>
       </nav>
 
@@ -33,6 +38,8 @@ function MyApp() {
         <Route path="/add" element={<AddEmployee />} />
 
         <Route path="/update" element={<UpdateEmployees />} />
+
+        <Route path="/count" element={<EmpCount />} />
       </Routes>
     </div>
   );
